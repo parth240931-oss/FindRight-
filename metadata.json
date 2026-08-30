@@ -1,0 +1,6 @@
+{
+  "name": "Find Right ICP",
+  "description": "AI-assisted lead scoring, LinkedIn intelligence, and ICP qualification engine to find the right target accounts and decision-makers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
